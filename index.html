@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>石垣島 名所ガイド | Ishigaki Guide</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <h1 class="logo">石垣島 名所ガイド</h1>
+    <nav class="lang-nav">
+      <button onclick="setLang('ja')">🇯🇵 日本語</button>
+      <button onclick="setLang('en')">🇺🇸 English</button>
+      <button onclick="setLang('zh')">🇨🇳 中文</button>
+      <button onclick="setLang('ko')">🇰🇷 한국어</button>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <h2 data-i18n="hero_title">石垣島の自然と絶景を楽しもう</h2>
+      <p data-i18n="hero_text">沖縄・八重山諸島の中心「石垣島」。透明な海と豊かな自然、雄大な景色が訪れる人々を魅了します。</p>
+    </div>
+  </section>
+
+  <section class="section spot">
+    <div class="wrap">
+      <h2 data-i18n="kabira_title">川平湾</h2>
+      <p data-i18n="kabira_text">エメラルドグリーンの海と白い砂浜が広がる石垣島随一の景勝地。遊泳は禁止ですが、グラスボートで熱帯魚やサンゴ礁を鑑賞できます。</p>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Kabira_Bay_20130719.JPG/640px-Kabira_Bay_20130719.JPG" alt="川平湾">
+    </div>
+  </section>
+
+  <section class="section spot alt">
+    <div class="wrap">
+      <h2 data-i18n="tamatori_title">玉取崎展望台</h2>
+      <p data-i18n="tamatori_text">石垣島北部に位置し、海と山のコントラストが一望できる絶景スポット。展望台までの遊歩道には南国の花々が咲き誇ります。</p>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Tamatorizaki_observatory.jpg/640px-Tamatorizaki_observatory.jpg" alt="玉取崎展望台">
+    </div>
+  </section>
+
+  <section class="section spot">
+    <div class="wrap">
+      <h2 data-i18n="shiraho_title">白保海岸</h2>
+      <p data-i18n="shiraho_text">全長数キロにわたって広がる青い珊瑚礁が有名なビーチ。シュノーケリングに最適で、世界的にも貴重なアオサンゴ群落が広がります。</p>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Shiraho_Coral_Reef.jpg/640px-Shiraho_Coral_Reef.jpg" alt="白保海岸">
+    </div>
+  </section>
+
+  <section class="section spot alt">
+    <div class="wrap">
+      <h2 data-i18n="hirakubo_title">平久保崎灯台</h2>
+      <p data-i18n="hirakubo_text">石垣島の最北端に建つ灯台。コバルトブルーの海と、岬の先端に続く草原が織りなす景観はまさに絶景。ドライブコースとしても人気です。</p>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Hirakubozaki_Lighthouse.JPG/640px-Hirakubozaki_Lighthouse.JPG" alt="平久保崎灯台">
+    </div>
+  </section>
+
+  <section class="section map">
+    <div class="wrap">
+      <h2 data-i18n="map_title">石垣島の位置</h2>
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d361264.3777116725!2d124.03199361391844!3d24.396498727196376!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x34f4c1c6ef16a3d7%3A0x38a25a6b52ffb62!2z5pel5pys44CB5biC5Y2X5rWc5Zyw5Yy6!5e0!3m2!1sja!2sjp!4v1693485830000" width="100%" height="360" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>© <span id="year"></span> Ishigaki Guide</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
